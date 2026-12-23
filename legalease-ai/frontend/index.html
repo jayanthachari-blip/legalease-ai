@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LegalEase AI — Legal Documents Made Simple</title>
+  <meta name="description" content="Upload images, scanned photos, or PDFs of legal documents and let LegalEase AI translate complicated legal language into simple everyday English with RAG citations." />
+
+  <!-- Fonts: Editorial Serif + Modern Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: {
+              50: '#FDFCFA',
+              100: '#FAF8F3',
+              200: '#F3EEE4',
+              300: '#E8E0D0',
+            },
+            navy: {
+              950: '#091524',
+              900: '#0F2137',
+              800: '#173152',
+              700: '#214470',
+              100: '#E7EDF4',
+            },
+            gold: {
+              700: '#9A7422',
+              600: '#B58B2B',
+              500: '#C59B38',
+              400: '#D8B65C',
+              200: '#EFE1B8',
+              100: '#F8F2E2',
+            },
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Custom Design Tokens & Animations -->
+  <link rel="stylesheet" href="/static/styles.css" />
+
+  <!-- React 18 & Babel (zero build step needed) -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body class="bg-cream-100 text-navy-900 font-sans antialiased selection:bg-gold-200 selection:text-navy-900">
+  <div id="root">
+    <div style="min-height:100vh;display:flex;align-items:center;justify-content:center;background:#FAF8F3;color:#0F2137;font-family:system-ui,sans-serif;">
+      Loading LegalEase AI...
+    </div>
+  </div>
+  <script type="text/babel" src="/static/app.js"></script>
+</body>
+</html>
